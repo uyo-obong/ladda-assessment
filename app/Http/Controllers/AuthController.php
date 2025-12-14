@@ -20,6 +20,7 @@ class AuthController extends Controller
         $user = User::create([
             'name'     => $request->name,
             'email'    => $request->email,
+            'balance'  => 1000, // Credit the account. This is temporary because is for testing
             'password' => Hash::make($request->password),
         ]);
 
